@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AdSignal — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #0a0a0c;
+    --surface: #17171b;
+    --border: #25252b;
+    --text: #f2f2f4;
+    --text-secondary: #c7c7cf;
+    --text-tertiary: #87878f;
+    --accent: #8b7bff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 100px; }
+  .mark {
+    width: 40px; height: 40px; border-radius: 12px; margin-bottom: 20px;
+    background: linear-gradient(135deg, #8b7bff, #6a5cff);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .mark svg { width: 20px; height: 20px; color: #fff; }
+  h1 { font-size: 26px; font-weight: 700; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .updated { color: var(--text-tertiary); font-size: 13px; margin-bottom: 40px; }
+  h2 {
+    font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+    color: var(--accent); margin: 40px 0 12px;
+  }
+  p { color: var(--text-secondary); font-size: 15px; margin: 0 0 14px; }
+  ul { color: var(--text-secondary); font-size: 15px; padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  strong { color: var(--text); }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+    padding: 20px 22px; margin: 16px 0;
+  }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border);
+    color: var(--text-tertiary); font-size: 13px;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="mark">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M10 2.2 11.7 8 17.5 9.7 11.7 11.4 10 17.2 8.3 11.4 2.5 9.7 8.3 8Z"/>
+      </svg>
+    </div>
+    <h1>AdSignal — Privacy Policy</h1>
+    <div class="updated">Last updated: July 2026</div>
+
+    <p>AdSignal is a Chrome extension that scans Meta Ad Library and Google Ads Transparency Center pages, captures screenshots of ad creatives, and exports the results to Excel and HTML reports. AdSignal has no backend server and no account system — everything runs locally inside your own Chrome browser.</p>
+
+    <h2>What data AdSignal collects</h2>
+    <p><strong>Ad creative data.</strong> When you click "Scan Ads on This Page" on a supported site, AdSignal reads that page's content to capture ad screenshots and metadata (headline, description, CTA, format, category, etc.). This data is stored only in your browser's local extension storage and is never transmitted to AdSignal, its developer, or any third party by default.</p>
+    <p><strong>Nothing else.</strong> AdSignal does not collect personally identifiable information, health data, financial data, location, browsing/web history, or user activity (clicks, keystrokes, etc.). It does not track you across sites and has no analytics or telemetry of any kind.</p>
+
+    <h2>Optional AI-powered "Creative Insights" feature</h2>
+    <p>AdSignal includes an opt-in feature that reads the on-screen text of a captured ad creative using an AI vision model. This feature is off by default and only activates if you explicitly choose it and supply your own API key.</p>
+    <div class="card">
+      <ul>
+        <li><strong>Google Gemini or Anthropic Claude:</strong> the specific creative screenshot image(s) you request are sent directly from your browser to that provider's API, using your own API key. AdSignal's developer never sees this data. Each provider's own privacy policy governs their handling of that request.</li>
+        <li><strong>Free offline reader:</strong> no data leaves your computer at all. Text is read locally using a bundled OCR engine (Tesseract). The only network request in this mode is a one-time download of a static language-data file, containing no user data.</li>
+        <li>Your API key, if provided, is stored only in your browser's local extension storage and is never sent anywhere except directly to the provider you selected, as part of each read request.</li>
+      </ul>
+    </div>
+
+    <h2>Data sharing</h2>
+    <p>AdSignal does not sell, rent, or share data with third parties, except as described above for the optional Creative Insights feature — and even then, only the specific image you ask it to read, sent directly by your own browser using your own credentials.</p>
+
+    <h2>Data retention and deletion</h2>
+    <p>All scanned data is stored locally in your browser and remains there until you export it, clear it using the "Clear saved results" button in the extension, or uninstall the extension (which removes all locally stored data along with it).</p>
+
+    <h2>Permissions</h2>
+    <p>AdSignal requests the minimum browser permissions needed for its single purpose: reading and screenshotting the active tab when you initiate a scan on a supported site, saving exported files to your Downloads folder, and storing scan results locally.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the "Last updated" date above will be revised accordingly.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy or AdSignal's data practices can be sent to: <strong>hariforge26@gmail.com</strong></p>
+
+    <footer>AdSignal — Meta &amp; Google Ad Intelligence</footer>
+  </div>
+</body>
+</html>
